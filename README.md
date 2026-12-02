@@ -9,6 +9,12 @@ https://www.linkedin.com/posts/chetali-nagar_freelancedeveloper-websitedeveloper
 
 The request covers responsive company website development, performance, basic SEO, and deployment. This is our own interpretation for a different fictional business, not commissioned work or an affiliation. The listing's current hiring status is not verified.
 
+## Live website
+
+https://markellos-dev.github.io/oak-and-field-website/
+
+Repository: https://github.com/Markellos-Dev/oak-and-field-website
+
 ## Preview
 
 Open index.html in your browser. Keep the HTML, CSS, JavaScript, and assets folder together. No packages or build step are needed.
@@ -44,7 +50,7 @@ Open index.html in your browser. Keep the HTML, CSS, JavaScript, and assets fold
 
 ## Delivery status
 
-The four-page static portfolio demo is finished locally. Chrome desktop views were visually reviewed for Home, Services, About, and Contact; the Home layout was also reviewed at 375px. The contact page's interior-service preselection and successful demo submission were verified in Chrome. Static link/asset and document structure checks are recorded in QA.md. Public deployment and GitHub upload have not been performed for this project. No CMS, real enquiry delivery, pricing, reviews, credentials, or customer results are included. Shared header/footer markup is duplicated in the static files; a future component or templating step can remove that duplication.
+The four-page static portfolio demo is finished locally. Chrome desktop views were visually reviewed for Home, Services, About, and Contact; the Home layout was also reviewed at 375px. The contact page's interior-service preselection and successful demo submission were verified in Chrome. Static link/asset and document structure checks are recorded in QA.md. Uploaded to GitHub and published with GitHub Pages. The live homepage, service navigation, service preselection, and demo submission were verified. No CMS, real enquiry delivery, pricing, reviews, credentials, or customer results are included. Shared header/footer markup is duplicated in the static files; a future component or templating step can remove that duplication.
 
 ## Portfolio description
 
