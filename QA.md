@@ -17,4 +17,13 @@
 
 ## Limits
 
-This is a static portfolio demo, not a CMS or live enquiry service. No information is sent or saved by the form. Not deployed publicly. No Lighthouse benchmark, full accessibility audit, or Safari/Firefox/device certification is claimed. Mobile visual review covered the homepage, not every page and every viewport.
+This is a static portfolio demo, not a CMS or live enquiry service. No information is sent or saved by the form. Published on GitHub Pages; see deployment checks below. No Lighthouse benchmark, full accessibility audit, or Safari/Firefox/device certification is claimed. Mobile visual review covered the homepage, not every page and every viewport.
+
+## Deployment checks
+
+- GitHub Pages deployment completed successfully from main / (root).
+- All eleven text files were verified against the uploaded versions before the documentation update; all three image blob hashes matched local files.
+- Live homepage styling and photography rendered correctly.
+- Live Services-to-Contact link preselected Interior refresh.
+- Valid fictional form input displayed the local demo confirmation.
+- Live URL: https://markellos-dev.github.io/oak-and-field-website/
